@@ -1,0 +1,1 @@
+{"uuid": "ffba7191-ec6a-46a1-bb12-bee23934ac93", "befores": [{"name": "exception_type", "status": "passed", "start": 1796145873938, "stop": 1796145873938}], "afters": [{"name": "exception_type::<lambda>", "start": 1796145873939}], "start": 1796145873938, "stop": 1796145873939}
