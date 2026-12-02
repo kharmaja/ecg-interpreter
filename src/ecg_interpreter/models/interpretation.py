@@ -2,15 +2,6 @@ from dataclasses import dataclass
 from enum import Enum
 
 
-@dataclass
-class Interpretation:
-    """
-    Интерпретация данных ЭКГ
-    """
-    diagnosis: Diagnosis
-    urgency: Urgency
-
-
 class Diagnosis(str, Enum):
     """
     Диагноз
@@ -32,3 +23,13 @@ class Urgency(str, Enum):
     NONE = "none"
     PLANNED = "planned"
     URGENT = "urgent"
+
+
+@dataclass
+class Interpretation:
+    """
+    Интерпретация данных ЭКГ
+    """
+    diagnosis: Diagnosis
+    urgency: Urgency
+

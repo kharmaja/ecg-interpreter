@@ -1,0 +1,1 @@
+{"uuid": "e57c0f4b-5513-483f-8cdf-ad103d0e7a31", "befores": [{"name": "expected", "status": "passed", "start": 1796145873941, "stop": 1796145873941}], "afters": [{"name": "expected::<lambda>", "start": 1796145873941}], "start": 1796145873941, "stop": 1796145873941}
