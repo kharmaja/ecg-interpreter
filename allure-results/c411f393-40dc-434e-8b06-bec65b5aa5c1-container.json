@@ -1,0 +1,1 @@
+{"uuid": "4ed2d7b2-347d-436d-b9e9-c816af425754", "children": ["aa6f428c-62d7-4ee8-808c-08e5e3bd9969"], "befores": [{"name": "ecg_data_factory", "status": "passed", "start": 1796223020045, "stop": 1796223020045}], "afters": [{"name": "ecg_data_factory::<lambda>", "start": 1796223020046}], "start": 1796223020045, "stop": 1796223020046}

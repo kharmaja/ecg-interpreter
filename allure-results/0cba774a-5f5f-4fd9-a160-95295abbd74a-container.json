@@ -1,0 +1,1 @@
+{"uuid": "32710055-8d8e-4f29-9dad-2a100387992f", "befores": [{"name": "data_kwargs", "status": "passed", "start": 1796223020296, "stop": 1796223020296}], "afters": [{"name": "data_kwargs::<lambda>", "start": 1796223020297}], "start": 1796223020296, "stop": 1796223020297}
